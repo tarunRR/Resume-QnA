@@ -1,0 +1,8 @@
+ollama
+pypdf
+langchain-huggingface
+langchain
+langchain_community
+sentence_transformers
+vectorstore
+faiss-cpu
